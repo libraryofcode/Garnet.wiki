@@ -1,5 +1,5 @@
-# Can I install ShadowShard myself
-Yes, you are more than welcome to add ShadowShard yourself, the only thing we ask from you is you keep the `info.js` command intact. If we find that you edited the info command to make it look like you made it, we have the right to ban you from this repository and our Discord server.
+# Can I install Moonglow myself
+Yes, you are more than welcome to add Moonglow yourself, the only thing we ask from you is you keep the `info.js` command intact. If we find that you edited the info command to make it look like you made it, we have the right to ban you from this repository and our Discord server.
 
 ## What things do I need first before I install
 1. Install Node.js here: https://nodejs.org/en/download/ and select your OS.
@@ -7,7 +7,7 @@ Yes, you are more than welcome to add ShadowShard yourself, the only thing we as
 
 ### Okay, I installed all of that, what do I do now?
 1) Open up a new "Git Bash" in the folder or area you want to install the bot in by right clicking that area and clicking on "git bash"
-2) In the command, run > git clone https://github.com/FCCouncil/ShadowShard.git
+2) In the command, run > git clone https://github.com/FCCouncil/Moonglow.git
 3) You're all done with installing!
 
 ### Configuration
