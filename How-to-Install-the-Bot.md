@@ -8,7 +8,8 @@ Yes, you are more than welcome to add Moonglow yourself, the only thing we ask f
 ### Okay, I installed all of that, what do I do now?
 1) Open up a new "Git Bash" in the folder or area you want to install the bot in by right clicking that area and clicking on "git bash"
 2) In the command, run > git clone https://github.com/FCCouncil/Moonglow.git
-3) You're all done with installing!
+3) Now we need to install of the required libraries that the bot requires to run, you can do `npm install` to do this.
+4) You're all done with installing!
 
 ### Configuration
 Now, we need to configure your bot. When you download that file, there's something in there called `config.js.example`. Copy that file into another one and call it `config.js`. Then you can delete the example.
