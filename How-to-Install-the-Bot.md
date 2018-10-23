@@ -1,3 +1,8 @@
+> This wiki is rather outdated, a lot. You'll have to use version below 2.0 for this to work. We'll be updating this wiki when we have the time to.
+***
+
+
+
 # Can I install Moonglow myself
 Yes, you are more than welcome to add Moonglow yourself, the only thing we ask from you is you keep the `info.js` command intact. If we find that you edited the info command to make it look like you made it, we have the right to ban you from this repository and our Discord server.
 
