@@ -1,4 +1,8 @@
-> This wiki is rather outdated, a lot. You'll have to use version below 2.0 for this to work. We'll be updating this wiki when we have the time to.
+> The Fortnite Community Development Team will no longer support downloads of Moonglow.
+Moonglow is only for reference purposes here, and we will not provide any documentation or instructions on how to get the bot to run, so please don't ask. If you are skilled in this work, and know how to run this bot yourself. Feel free to set it up, however we will not provide support.
+
+The guide at the bottom of the page works for Moonglow (discord.js) version 3.5 and below. 
+This guide does not work for Moonglow (eris/alpha) *any* versions.
 ***
 
 
