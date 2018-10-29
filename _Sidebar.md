@@ -7,6 +7,4 @@
 ### Moderator
 ### Deputy Moderator
 ### Event Coordinator
-### Partner Supervisor
-
 
