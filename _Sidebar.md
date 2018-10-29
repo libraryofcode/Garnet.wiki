@@ -1,5 +1,6 @@
 # Fortnite Community 
 ## Council
+## Core Developer
 ## Board of Directors
 ## Staff
 ### Public Relations
